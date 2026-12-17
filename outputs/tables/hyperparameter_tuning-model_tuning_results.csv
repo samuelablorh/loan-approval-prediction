@@ -1,0 +1,15 @@
+,Model,Tuned CV Recall,Tuned CV Recall Std,Best Parameters
+0,Support Vector Machine,0.9851624231782266,0.018810552050348844,"{'model__C': 0.1, 'model__class_weight': None, 'model__kernel': 'rbf'}"
+1,Logistic Regression,0.9821773485513609,0.017346382976315827,"{'model__C': 0.01, 'model__class_weight': None}"
+2,Linear Discriminant Analysis,0.9821773485513609,0.017346382976315827,{'model__shrinkage': 'auto'}
+3,Quadratic Discriminant Analysis,0.9821773485513609,0.017346382976315827,{'model__reg_param': 1.0}
+4,Random Forest,0.9821773485513609,0.017346382976315827,"{'model__class_weight': None, 'model__max_depth': 5, 'model__min_samples_leaf': 1, 'model__n_estimators': 100}"
+5,Ridge Classifier,0.9821773485513609,0.017346382976315827,"{'model__alpha': 0.1, 'model__class_weight': None}"
+6,Extra Trees,0.9821773485513609,0.017346382976315827,"{'model__class_weight': None, 'model__max_depth': 5, 'model__min_samples_leaf': 1, 'model__n_estimators': 100}"
+7,XGBoost,0.9821773485513609,0.017346382976315827,"{'model__colsample_bytree': 0.8, 'model__learning_rate': 0.03, 'model__max_depth': 2, 'model__n_estimators': 100, 'model__subsample': 0.8}"
+8,LightGBM,0.9821773485513609,0.017346382976315827,"{'model__colsample_bytree': 0.8, 'model__learning_rate': 0.03, 'model__max_depth': 3, 'model__n_estimators': 100, 'model__num_leaves': 15}"
+9,CatBoost,0.9762510974539069,0.02011110560299403,"{'model__depth': 4, 'model__iterations': 100, 'model__learning_rate': 0.03}"
+10,K-Nearest Neighbors,0.9762510974539069,0.02011110560299403,"{'model__n_neighbors': 11, 'model__p': 1, 'model__weights': 'uniform'}"
+11,Gradient Boosting,0.9762510974539069,0.02011110560299403,"{'model__learning_rate': 0.03, 'model__max_depth': 2, 'model__n_estimators': 100}"
+12,Decision Tree,0.9703687445127305,0.01623163638052554,"{'model__class_weight': None, 'model__max_depth': 3, 'model__min_samples_leaf': 1}"
+13,Naive Bayes,0.9378402107111501,0.029806298572220127,{'model__var_smoothing': 1e-11}

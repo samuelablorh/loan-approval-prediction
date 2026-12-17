@@ -1,0 +1,21 @@
+,Value
+Model,Support Vector Machine
+Initial CV Recall,0.9792800702370501
+Initial CV Recall Std,0.01782373265122014
+Initial Test Accuracy,0.8536585365853658
+Initial Test Precision,0.8316831683168316
+Initial Test Recall,0.9882352941176471
+Initial Test F1,0.9032258064516129
+Initial Test Specificity,0.5526315789473685
+Initial Test ROC-AUC,0.7704334365325077
+Initial Test PR-AUC,0.8300287417550937
+Tuned CV Recall,0.9851624231782266
+Tuned CV Recall Std,0.018810552050348844
+Tuned Test Accuracy,0.8455284552845529
+Tuned Test Precision,0.8235294117647058
+Tuned Test Recall,0.9882352941176471
+Tuned Test F1,0.8983957219251337
+Tuned Test Specificity,0.5263157894736842
+Tuned Test ROC-AUC,0.7572755417956657
+Tuned Test PR-AUC,0.82197091175064
+Best Parameters,"{'model__C': 0.1, 'model__class_weight': None, 'model__kernel': 'rbf'}"
