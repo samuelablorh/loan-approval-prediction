@@ -1,0 +1,16 @@
+,Feature_1,Feature_2,Cramers_V
+0,gender,married,0.3900631923647377
+1,married,dependents,0.3774352100565538
+2,gender,dependents,0.1821624546474144
+3,dependents,self_employed,0.12566697940332403
+4,gender,property_area,0.10080628529033273
+5,dependents,education,0.10070458624556203
+6,married,education,0.0764461099244613
+7,education,property_area,0.0715221809941603
+8,gender,education,0.06353239683234886
+9,dependents,property_area,0.0628065980229495
+10,self_employed,property_area,0.04240484847826255
+11,married,property_area,0.020981846257385764
+12,married,self_employed,0.006832189584792371
+13,gender,self_employed,0.0021051006630140143
+14,education,self_employed,0.0009533796488238965

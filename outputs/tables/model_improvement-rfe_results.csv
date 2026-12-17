@@ -1,0 +1,6 @@
+,Feature,Selected,Ranking
+0,credit_history,True,1
+1,loan_amount,False,2
+2,loan_amount_term,False,3
+3,coapplicant_income,False,4
+4,applicant_income,False,5
