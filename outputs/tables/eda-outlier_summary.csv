@@ -1,0 +1,7 @@
+,feature,lower_bound,upper_bound,outlier_count,outlier_percentage
+4,credit_history,1.0,1.0,89,14.5
+3,loan_amount_term,360.0,360.0,88,14.33
+0,applicant_income,-1498.75,10171.25,50,8.14
+2,loan_amount,-2.0,270.0,39,6.35
+1,coapplicant_income,-3445.875,5743.125,18,2.93
+5,loan_status,-1.5,2.5,0,0.0
